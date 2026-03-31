@@ -1,0 +1,90 @@
+# Sample House Price Prediction Inputs
+# Copy these values into the Streamlit app to test
+
+## Example 1: Starter Home
+- Overall Quality: 4
+- Above Ground Living Area: 1000 sq ft
+- Total Basement SF: 500
+- Garage Cars: 1
+- Garage Area: 200 sq ft
+- Year Built: 1970
+- Year Remodeled: 1970
+- Full Bathrooms: 1
+- Half Bathrooms: 0
+- Total Rooms Above Ground: 4
+- Neighborhood: NAmes
+- Lot Area: 8000 sq ft
+- Fireplaces: 0
+- Pool Area: 0
+
+## Example 2: Family Home (Recommended)
+- Overall Quality: 6
+- Above Ground Living Area: 1800 sq ft
+- Total Basement SF: 1000
+- Garage Cars: 2
+- Garage Area: 400 sq ft
+- Year Built: 2000
+- Year Remodeled: 2000
+- Full Bathrooms: 2
+- Half Bathrooms: 1
+- Total Rooms Above Ground: 6
+- Neighborhood: NWAmes
+- Lot Area: 10000 sq ft
+- Fireplaces: 1
+- Pool Area: 0
+
+## Example 3: Luxury Home
+- Overall Quality: 8
+- Above Ground Living Area: 3000 sq ft
+- Total Basement SF: 1500
+- Garage Cars: 3
+- Garage Area: 600 sq ft
+- Year Built: 2015
+- Year Remodeled: 2020
+- Full Bathrooms: 3
+- Half Bathrooms: 1
+- Total Rooms Above Ground: 8
+- Neighborhood: NridgHt
+- Lot Area: 15000 sq ft
+- Fireplaces: 2
+- Pool Area: 0
+
+## Example 4: Premium Estate
+- Overall Quality: 10
+- Above Ground Living Area: 4500 sq ft
+- Total Basement SF: 2000
+- Garage Cars: 4
+- Garage Area: 1000 sq ft
+- Year Built: 2020
+- Year Remodeled: 2020
+- Full Bathrooms: 4
+- Half Bathrooms: 2
+- Total Rooms Above Ground: 10
+- Neighborhood: NoRidge
+- Lot Area: 25000 sq ft
+- Fireplaces: 3
+- Pool Area: 400
+
+## Example 5: Fixer-Upper
+- Overall Quality: 3
+- Above Ground Living Area: 1200 sq ft
+- Total Basement SF: 600
+- Garage Cars: 1
+- Garage Area: 250 sq ft
+- Year Built: 1950
+- Year Remodeled: 1950
+- Full Bathrooms: 1
+- Half Bathrooms: 0
+- Total Rooms Above Ground: 5
+- Neighborhood: IDOTRR
+- Lot Area: 6000 sq ft
+- Fireplaces: 0
+- Pool Area: 0
+
+## Expected Price Ranges
+# (approximate based on typical model performance)
+- Starter Home: $100,000 - $140,000
+- Family Home: $180,000 - $250,000
+- Luxury Home: $350,000 - $450,000
+- Premium Estate: $500,000 - $700,000
+- Fixer-Upper: $70,000 - $100,000
